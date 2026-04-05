@@ -1,0 +1,322 @@
+.doctor-shell {
+  min-height: 100vh;
+  padding: 38px 24px 54px;
+  color: #eff6ff;
+  background:
+    linear-gradient(145deg, rgba(8, 47, 73, 0.88), rgba(12, 74, 110, 0.74)),
+    radial-gradient(circle at top right, rgba(125, 211, 252, 0.2), transparent 32%),
+    radial-gradient(circle at bottom left, rgba(14, 165, 233, 0.16), transparent 28%);
+}
+
+.doctor-login-shell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.doctor-login-card,
+.doctor-summary-card,
+.doctor-panel,
+.doctor-video-panel,
+.doctor-call-footer {
+  background: rgba(7, 18, 34, 0.64);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 60px rgba(2, 6, 23, 0.28);
+  backdrop-filter: blur(18px);
+}
+
+.doctor-login-card {
+  width: min(1080px, 100%);
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 26px;
+}
+
+.doctor-login-copy,
+.doctor-form-card,
+.doctor-summary-card,
+.doctor-panel,
+.doctor-video-panel,
+.doctor-call-footer {
+  border-radius: 28px;
+  padding: 30px;
+}
+
+.doctor-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #bae6fd;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.82rem;
+}
+
+.doctor-login-copy h1,
+.doctor-hero__copy h1,
+.doctor-call-header h1 {
+  margin: 18px 0 14px;
+  font-size: clamp(2.2rem, 4.8vw, 4rem);
+  line-height: 1;
+  color: #f0f9ff;
+}
+
+.doctor-login-copy p,
+.doctor-hero__copy p,
+.doctor-form-card p,
+.doctor-muted,
+.doctor-note p,
+.doctor-call-header p,
+.doctor-video-head span,
+.doctor-call-footer p {
+  color: rgba(224, 242, 254, 0.8);
+}
+
+.doctor-points {
+  margin: 22px 0 0;
+  padding-left: 18px;
+  text-align: left;
+}
+
+.doctor-points li + li {
+  margin-top: 10px;
+}
+
+.doctor-form-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+.doctor-form-card h2,
+.doctor-panel h2,
+.doctor-video-head h2 {
+  margin: 0;
+  color: #fff;
+}
+
+.doctor-input {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  padding: 14px 16px;
+  color: #eff6ff;
+  background: rgba(255, 255, 255, 0.08);
+  outline: none;
+}
+
+.doctor-input::placeholder {
+  color: rgba(224, 242, 254, 0.52);
+}
+
+.doctor-primary-button,
+.doctor-secondary-button,
+.doctor-danger-button {
+  border: 0;
+  border-radius: 16px;
+  padding: 14px 20px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.doctor-primary-button {
+  color: #062033;
+  background: linear-gradient(135deg, #67e8f9, #38bdf8);
+}
+
+.doctor-secondary-button {
+  color: #eff6ff;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.doctor-danger-button {
+  color: #fff;
+  background: linear-gradient(135deg, #dc2626, #f97316);
+}
+
+.doctor-primary-button:hover,
+.doctor-secondary-button:hover,
+.doctor-danger-button:hover {
+  transform: translateY(-1px);
+}
+
+.doctor-hero {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.doctor-hero__copy {
+  text-align: left;
+}
+
+.doctor-summary-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.summary-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.doctor-grid {
+  max-width: 1180px;
+  margin: 24px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.incoming-call-card {
+  margin-top: 18px;
+  border-radius: 24px;
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.incoming-call-card h3 {
+  margin-top: 0;
+  color: #f0f9ff;
+}
+
+.detail-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.detail-line:last-of-type {
+  border-bottom: 0;
+}
+
+.doctor-actions {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.doctor-note-list {
+  display: grid;
+  gap: 14px;
+}
+
+.doctor-note {
+  border-radius: 22px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.doctor-call-shell {
+  background:
+    linear-gradient(155deg, rgba(3, 20, 34, 0.9), rgba(8, 47, 73, 0.85)),
+    radial-gradient(circle at top left, rgba(103, 232, 249, 0.18), transparent 30%);
+}
+
+.doctor-call-header,
+.doctor-video-grid,
+.doctor-call-footer {
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.doctor-call-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: end;
+  margin-bottom: 24px;
+}
+
+.doctor-call-tips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.doctor-call-tips span {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.doctor-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.doctor-video-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 14px;
+  text-align: left;
+}
+
+.doctor-video-frame {
+  position: relative;
+  min-height: 360px;
+  border-radius: 22px;
+  overflow: hidden;
+  background: linear-gradient(145deg, rgba(17, 24, 39, 0.92), rgba(2, 6, 23, 0.98));
+}
+
+.doctor-video-frame > div,
+.doctor-video-frame .agora_video_player {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.doctor-call-footer {
+  margin-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+@media (max-width: 960px) {
+  .doctor-login-card,
+  .doctor-hero,
+  .doctor-grid,
+  .doctor-video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-call-header,
+  .doctor-call-footer,
+  .doctor-video-head,
+  .detail-line,
+  .summary-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .doctor-video-frame {
+    min-height: 260px;
+  }
+}
